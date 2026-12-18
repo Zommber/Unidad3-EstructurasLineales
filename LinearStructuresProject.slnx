@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="LinearStructuresProject/LinearStructuresProject.csproj" />
+  <Project Path="LinearStructuresUI/LinearStructuresUI.csproj" />
+</Solution>

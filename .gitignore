@@ -1,0 +1,10 @@
+bin/
+obj/
+.vs/
+*.user
+*.suo
+/ENSAYO_COMPARATIVO/
+/REPORTES/
+/PRESENTACION_*.pptx
+/GUION_PRESENTACION_*.docx
+/Codigo_Unidad3_EstructurasLineales.zip

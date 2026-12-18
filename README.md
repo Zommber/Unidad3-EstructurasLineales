@@ -33,7 +33,7 @@ dotnet run --project LinearStructuresProject\LinearStructuresProject.csproj -- -
 
 ## Publicación
 
-Repositorio de GitHub: [agregar enlace después de publicar]
+Repositorio de GitHub: [Unidad3-EstructurasLineales](https://github.com/Zommber/Unidad3-EstructurasLineales)
 
 Videos públicos del canal del alumno: [agregar enlaces después de publicar]
 
